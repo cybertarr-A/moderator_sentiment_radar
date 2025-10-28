@@ -1,0 +1,10 @@
+# config.py
+REDDIT_CLIENT_ID = "YOUR_CLIENT_ID"
+REDDIT_CLIENT_SECRET = "YOUR_CLIENT_SECRET"
+REDDIT_USERNAME = "YOUR_APP_USERNAME"
+REDDIT_PASSWORD = "YOUR_APP_PASSWORD"
+USER_AGENT = "ModeratorSentimentRadarBot/0.1 by YOUR_USERNAME"
+
+# Sensitivity threshold (-1 negative, +1 positive)
+THRESHOLD = -0.4
+DB_PATH = "threads.db"
